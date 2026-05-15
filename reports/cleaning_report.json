@@ -1,0 +1,122 @@
+{
+  "rules": {
+    "common": [
+      "all values must be numeric and finite",
+      "index must be a non-negative integer",
+      "duplicate indices are removed",
+      "processed paired tables keep only indices present in both cleaned sources"
+    ],
+    "X_bp": [
+      "all material properties must be positive",
+      "epoxy groups percentage must be in (0, 100]"
+    ],
+    "X_nup": [
+      "stitch angle must be in [0, 90] degrees",
+      "stitch step must be positive",
+      "stitch density must be positive"
+    ]
+  },
+  "raw_rows_without_header": {
+    "X_bp": 1023,
+    "X_nup": 1040
+  },
+  "dropped_as_invalid": {
+    "X_bp": [],
+    "X_nup": [
+      {
+        "source_row": 21,
+        "index": 19.0,
+        "reason": "non_positive_stitch_step",
+        "values": [
+          19.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "dropped_because_not_in_inner_merge_pair": {
+    "X_bp": [
+      {
+        "index": 19,
+        "reason": "missing_matching_valid_row_in_X_nup"
+      }
+    ],
+    "X_nup": [
+      {
+        "index": 1023,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1024,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1025,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1026,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1027,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1028,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1029,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1030,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1031,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1032,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1033,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1034,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1035,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1036,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1037,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1038,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      },
+      {
+        "index": 1039,
+        "reason": "missing_matching_valid_row_in_X_bp"
+      }
+    ]
+  },
+  "processed_rows_without_header": {
+    "X_bp": 1022,
+    "X_nup": 1022
+  },
+  "rows_after_inner_merge": 1022
+}
